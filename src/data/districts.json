@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:01:20.234Z",
+  "generatedAt": "2026-12-02T07:26:27.176Z",
   "source": {
     "table": "B01001 (Sex by Age)",
     "survey": "U.S. Census Bureau, 2024 American Community Survey 1-Year Estimates",
@@ -18,7 +18,7 @@
   "stats": {
     "joined": 433,
     "vacant": 2,
-    "meanGap": 11.527713625866053,
+    "meanGap": 11.51385681293303,
     "medianGap": 11.2,
     "pctOlder": 0.7967667436489607,
     "minGap": -18.9,
@@ -140,7 +140,7 @@
         "party": "R",
         "dobMs": -247172400000
       },
-      "gapYears": 14.1
+      "gapYears": 14.2
     },
     {
       "geoid": "0402",
@@ -231,7 +231,7 @@
         "party": "R",
         "dobMs": 674283600000
       },
-      "gapYears": -16.3
+      "gapYears": -16.2
     },
     {
       "geoid": "0409",
@@ -530,7 +530,7 @@
         "party": "D",
         "dobMs": -695242800000
       },
-      "gapYears": 35.4
+      "gapYears": 35.5
     },
     {
       "geoid": "0619",
@@ -647,7 +647,7 @@
         "party": "D",
         "dobMs": 131518800000
       },
-      "gapYears": 5.7
+      "gapYears": 5.8
     },
     {
       "geoid": "0628",
@@ -1206,7 +1206,7 @@
         "party": "R",
         "dobMs": -92602800000
       },
-      "gapYears": 11.4
+      "gapYears": 11.5
     },
     {
       "geoid": "1205",
@@ -1604,7 +1604,7 @@
         "party": "R",
         "dobMs": -38948400000
       },
-      "gapYears": 10
+      "gapYears": 10.1
     },
     {
       "geoid": "1308",
@@ -2384,7 +2384,7 @@
         "party": "R",
         "dobMs": -408135600000
       },
-      "gapYears": 18.9
+      "gapYears": 19
     },
     {
       "geoid": "2402",
@@ -2839,7 +2839,7 @@
         "party": "R",
         "dobMs": -278708400000
       },
-      "gapYears": 18.7
+      "gapYears": 18.8
     },
     {
       "geoid": "2707",
@@ -3294,7 +3294,7 @@
         "party": "D",
         "dobMs": 519627600000
       },
-      "gapYears": -5.2
+      "gapYears": -5.1
     },
     {
       "geoid": "3411",
@@ -3827,7 +3827,7 @@
         "party": "R",
         "dobMs": 551250000000
       },
-      "gapYears": -10.2
+      "gapYears": -10.1
     },
     {
       "geoid": "3711",
@@ -3983,7 +3983,7 @@
         "party": "R",
         "dobMs": 595400400000
       },
-      "gapYears": -13.5
+      "gapYears": -13.4
     },
     {
       "geoid": "3908",
@@ -4095,12 +4095,12 @@
       "district": 1,
       "adultMedianAge": 45.8,
       "member": {
-        "bioguide": "H001082",
+        "bioguide": "T000493",
         "name": "Kevin Hern",
         "party": "R",
-        "dobMs": -254862000000
+        "dobMs": -16311600000
       },
-      "gapYears": 19.2
+      "gapYears": 11.6
     },
     {
       "geoid": "4002",
@@ -4425,7 +4425,7 @@
         "party": "R",
         "dobMs": -329252400000
       },
-      "gapYears": 16.7
+      "gapYears": 16.8
     },
     {
       "geoid": "4216",
@@ -4542,7 +4542,7 @@
         "party": "R",
         "dobMs": -521751600000
       },
-      "gapYears": 24.6
+      "gapYears": 24.7
     },
     {
       "geoid": "4506",
@@ -4685,7 +4685,7 @@
         "party": "R",
         "dobMs": -102020400000
       },
-      "gapYears": 9.2
+      "gapYears": 9.3
     },
     {
       "geoid": "4709",
@@ -5187,7 +5187,7 @@
         "party": "R",
         "dobMs": 374475600000
       },
-      "gapYears": -1.2
+      "gapYears": -1.1
     },
     {
       "geoid": "4901",
@@ -5356,7 +5356,7 @@
         "party": "D",
         "dobMs": -616446000000
       },
-      "gapYears": 32.5
+      "gapYears": 32.6
     },
     {
       "geoid": "5109",

@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-30T23:01:20.234Z",
+  "generatedAt": "2026-12-02T07:26:27.176Z",
   "congress": 119,
   "overall": {
-    "meanDobMs": -110515643527,
-    "medianDobMs": -115758000000,
+    "meanDobMs": -110103581989,
+    "medianDobMs": -115066800000,
     "count": 533,
     "seats": 535
   },
   "senate": {
-    "meanDobMs": -286042032000,
+    "meanDobMs": -286231248000,
     "medianDobMs": -303721200000,
     "count": 100,
     "seats": 100
   },
   "house": {
-    "meanDobMs": -69978371363,
-    "medianDobMs": -54759600000,
+    "meanDobMs": -69427446651,
+    "medianDobMs": -52426800000,
     "count": 433,
     "seats": 435
   },
@@ -1893,7 +1893,7 @@
     {
       "birthYear": 1961,
       "party": "R",
-      "chamber": "house"
+      "chamber": "senate"
     },
     {
       "birthYear": 1957,
@@ -3256,11 +3256,6 @@
       "chamber": "house"
     },
     {
-      "birthYear": 1962,
-      "party": "R",
-      "chamber": "senate"
-    },
-    {
       "birthYear": 1981,
       "party": "R",
       "chamber": "house"
@@ -3288,6 +3283,11 @@
     {
       "birthYear": 1987,
       "party": "D",
+      "chamber": "house"
+    },
+    {
+      "birthYear": 1969,
+      "party": "R",
       "chamber": "house"
     }
   ]

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T23:01:20.234Z",
+  "generatedAt": "2026-12-02T07:26:27.176Z",
   "stats": {
     "totalMembers": 533,
-    "distinctDaysUsed": 262,
-    "emptyDays": 104,
-    "sharingPairs": 426,
-    "membersSharing": 428,
+    "distinctDaysUsed": 263,
+    "emptyDays": 103,
+    "sharingPairs": 424,
+    "membersSharing": 427,
     "daysWith2plus": 157,
-    "daysWith3plus": 82,
+    "daysWith3plus": 81,
     "daysWith4plus": 24,
     "daysWith5plus": 7,
     "maxDay": {
@@ -2828,6 +2828,19 @@
       ]
     },
     {
+      "md": "06-26",
+      "members": [
+        {
+          "bioguide": "T000493",
+          "name": "Kevin Hern",
+          "party": "R",
+          "chamber": "house",
+          "state": "OK",
+          "birthYear": 1969
+        }
+      ]
+    },
+    {
       "md": "06-27",
       "members": [
         {
@@ -3027,14 +3040,6 @@
     {
       "md": "07-11",
       "members": [
-        {
-          "bioguide": "A000383",
-          "name": "Alan Armstrong",
-          "party": "R",
-          "chamber": "senate",
-          "state": "OK",
-          "birthYear": 1962
-        },
         {
           "bioguide": "M000133",
           "name": "Edward J. Markey",
@@ -5234,7 +5239,7 @@
           "bioguide": "H001082",
           "name": "Kevin Hern",
           "party": "R",
-          "chamber": "house",
+          "chamber": "senate",
           "state": "OK",
           "birthYear": 1961
         },
