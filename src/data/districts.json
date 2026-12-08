@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:29:07.540Z",
+  "generatedAt": "2026-12-08T21:39:33.879Z",
   "source": {
     "table": "B01001 (Sex by Age)",
     "survey": "U.S. Census Bureau, 2024 American Community Survey 1-Year Estimates",
@@ -18,7 +18,7 @@
   "stats": {
     "joined": 433,
     "vacant": 2,
-    "meanGap": 11.529099307159356,
+    "meanGap": 11.530254041570444,
     "medianGap": 11.2,
     "pctOlder": 0.7967667436489607,
     "minGap": -18.9,
@@ -959,7 +959,7 @@
         "party": "D",
         "dobMs": 602312400000
       },
-      "gapYears": -5.2
+      "gapYears": -5.1
     },
     {
       "geoid": "0652",
@@ -2111,7 +2111,7 @@
         "party": "R",
         "dobMs": 425538000000
       },
-      "gapYears": -6.1
+      "gapYears": -6
     },
     {
       "geoid": "1903",
@@ -2605,7 +2605,7 @@
         "party": "R",
         "dobMs": -723063600000
       },
-      "gapYears": 24.7
+      "gapYears": 24.8
     },
     {
       "geoid": "2602",
@@ -4321,7 +4321,7 @@
         "party": "R",
         "dobMs": 397198800000
       },
-      "gapYears": -4.8
+      "gapYears": -4.7
     },
     {
       "geoid": "4208",
@@ -4945,7 +4945,7 @@
         "party": "R",
         "dobMs": 68965200000
       },
-      "gapYears": 11.5
+      "gapYears": 11.6
     },
     {
       "geoid": "4820",
