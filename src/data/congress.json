@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-15T07:13:34.826Z",
+  "generatedAt": "2026-12-16T04:37:33.071Z",
   "congress": 119,
   "overall": {
-    "meanDobMs": -110103581989,
-    "medianDobMs": -115066800000,
+    "meanDobMs": -110979253283,
+    "medianDobMs": -115758000000,
     "count": 533,
     "seats": 535
   },
   "senate": {
-    "meanDobMs": -286231248000,
-    "medianDobMs": -303721200000,
+    "meanDobMs": -290898576000,
+    "medianDobMs": -316033200000,
     "count": 100,
     "seats": 100
   },
@@ -3216,11 +3216,6 @@
       "chamber": "senate"
     },
     {
-      "birthYear": 1967,
-      "party": "R",
-      "chamber": "senate"
-    },
-    {
       "birthYear": 1975,
       "party": "R",
       "chamber": "senate"
@@ -3289,6 +3284,11 @@
       "birthYear": 1969,
       "party": "R",
       "chamber": "house"
+    },
+    {
+      "birthYear": 1952,
+      "party": "D",
+      "chamber": "senate"
     }
   ]
 }

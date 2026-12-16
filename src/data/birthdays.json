@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T07:13:34.826Z",
+  "generatedAt": "2026-12-16T04:37:33.071Z",
   "stats": {
     "totalMembers": 533,
-    "distinctDaysUsed": 263,
-    "emptyDays": 103,
-    "sharingPairs": 424,
-    "membersSharing": 427,
+    "distinctDaysUsed": 264,
+    "emptyDays": 102,
+    "sharingPairs": 422,
+    "membersSharing": 426,
     "daysWith2plus": 157,
-    "daysWith3plus": 81,
+    "daysWith3plus": 80,
     "daysWith4plus": 24,
     "daysWith5plus": 7,
     "maxDay": {
@@ -3657,14 +3657,6 @@
       "md": "08-25",
       "members": [
         {
-          "bioguide": "H001104",
-          "name": "Jon Husted",
-          "party": "R",
-          "chamber": "senate",
-          "state": "OH",
-          "birthYear": 1967
-        },
-        {
           "bioguide": "R000599",
           "name": "Raul Ruiz",
           "party": "D",
@@ -4874,6 +4866,19 @@
           "chamber": "house",
           "state": "NV",
           "birthYear": 1966
+        }
+      ]
+    },
+    {
+      "md": "11-09",
+      "members": [
+        {
+          "bioguide": "B000944",
+          "name": "Sherrod Brown",
+          "party": "D",
+          "chamber": "senate",
+          "state": "OH",
+          "birthYear": 1952
         }
       ]
     },
