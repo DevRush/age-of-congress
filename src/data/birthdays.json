@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T17:20:35.709Z",
+  "generatedAt": "2026-12-23T16:58:00.788Z",
   "stats": {
-    "totalMembers": 533,
-    "distinctDaysUsed": 264,
-    "emptyDays": 102,
-    "sharingPairs": 422,
-    "membersSharing": 426,
-    "daysWith2plus": 157,
+    "totalMembers": 531,
+    "distinctDaysUsed": 263,
+    "emptyDays": 103,
+    "sharingPairs": 421,
+    "membersSharing": 424,
+    "daysWith2plus": 156,
     "daysWith3plus": 80,
     "daysWith4plus": 24,
     "daysWith5plus": 7,
@@ -16,8 +16,8 @@
     }
   },
   "expected": {
-    "expectedEmptyDays": 84.57336178378301,
-    "expectedSharingPairs": 388.4328767123288
+    "expectedEmptyDays": 85.03868889358542,
+    "expectedSharingPairs": 385.52054794520546
   },
   "days": [
     {
@@ -5128,19 +5128,6 @@
       ]
     },
     {
-      "md": "11-25",
-      "members": [
-        {
-          "bioguide": "G000585",
-          "name": "Jimmy Gomez",
-          "party": "D",
-          "chamber": "house",
-          "state": "CA",
-          "birthYear": 1974
-        }
-      ]
-    },
-    {
       "md": "11-26",
       "members": [
         {
@@ -5400,14 +5387,6 @@
     {
       "md": "12-15",
       "members": [
-        {
-          "bioguide": "B000825",
-          "name": "Lauren Boebert",
-          "party": "R",
-          "chamber": "house",
-          "state": "CO",
-          "birthYear": 1986
-        },
         {
           "bioguide": "W000805",
           "name": "Mark R. Warner",
