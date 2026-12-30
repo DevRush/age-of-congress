@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:38:58.224Z",
+  "generatedAt": "2026-12-30T20:10:29.127Z",
   "source": {
     "table": "B01001 (Sex by Age)",
     "survey": "U.S. Census Bureau, 2024 American Community Survey 1-Year Estimates",
@@ -18,7 +18,7 @@
   "stats": {
     "joined": 431,
     "vacant": 4,
-    "meanGap": 11.633178654292351,
+    "meanGap": 11.63665893271462,
     "medianGap": 11.2,
     "pctOlder": 0.7981438515081206,
     "minGap": -18.8,
@@ -426,7 +426,7 @@
         "party": "D",
         "dobMs": -560286000000
       },
-      "gapYears": 25.4
+      "gapYears": 25.5
     },
     {
       "geoid": "0611",
@@ -1274,7 +1274,7 @@
         "party": "D",
         "dobMs": 853477200000
       },
-      "gapYears": -12.5
+      "gapYears": -12.4
     },
     {
       "geoid": "1211",
@@ -1352,7 +1352,7 @@
         "party": "R",
         "dobMs": -588625200000
       },
-      "gapYears": 23.5
+      "gapYears": 23.6
     },
     {
       "geoid": "1217",
@@ -1841,7 +1841,7 @@
         "party": "D",
         "dobMs": 111906000000
       },
-      "gapYears": 5.5
+      "gapYears": 5.6
     },
     {
       "geoid": "1709",
@@ -2179,7 +2179,7 @@
         "party": "R",
         "dobMs": -424551600000
       },
-      "gapYears": 23.2
+      "gapYears": 23.3
     },
     {
       "geoid": "2101",
@@ -2296,7 +2296,7 @@
         "party": "R",
         "dobMs": -263674800000
       },
-      "gapYears": 17.7
+      "gapYears": 17.8
     },
     {
       "geoid": "2204",
@@ -3050,7 +3050,7 @@
         "party": "R",
         "dobMs": 162363600000
       },
-      "gapYears": 6.8
+      "gapYears": 6.9
     },
     {
       "geoid": "3102",
@@ -3180,7 +3180,7 @@
         "party": "R",
         "dobMs": -531860400000
       },
-      "gapYears": 21.8
+      "gapYears": 21.9
     },
     {
       "geoid": "3403",
@@ -3505,7 +3505,7 @@
         "party": "D",
         "dobMs": -711745200000
       },
-      "gapYears": 35.7
+      "gapYears": 35.8
     },
     {
       "geoid": "3613",
@@ -3739,7 +3739,7 @@
         "party": "D",
         "dobMs": -430858800000
       },
-      "gapYears": 25.6
+      "gapYears": 25.7
     },
     {
       "geoid": "3705",
@@ -4571,7 +4571,7 @@
         "party": "R",
         "dobMs": 212907600000
       },
-      "gapYears": 2
+      "gapYears": 2.1
     },
     {
       "geoid": "4701",
@@ -4649,7 +4649,7 @@
         "party": "R",
         "dobMs": -153169200000
       },
-      "gapYears": 13.6
+      "gapYears": 13.7
     },
     {
       "geoid": "4707",
@@ -5086,7 +5086,7 @@
         "party": "R",
         "dobMs": -888433200000
       },
-      "gapYears": 40.3
+      "gapYears": 40.4
     },
     {
       "geoid": "4832",
@@ -5307,7 +5307,7 @@
         "party": "R",
         "dobMs": -42750000000
       },
-      "gapYears": 7.8
+      "gapYears": 7.9
     },
     {
       "geoid": "5106",
@@ -5450,7 +5450,7 @@
         "party": "R",
         "dobMs": 187678800000
       },
-      "gapYears": 4.1
+      "gapYears": 4.2
     },
     {
       "geoid": "5306",
