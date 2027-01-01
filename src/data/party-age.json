@@ -1,121 +1,121 @@
 {
-  "atYear": 2026,
+  "atYear": 2027,
   "convention": "edition-year age (atYear − birthYear); current-term party; Independents shown separately",
   "overall": [
     {
       "party": "D",
       "n": 259,
-      "meanAge": 60.254826254826256
+      "meanAge": 61.254826254826256
     },
     {
       "party": "R",
       "n": 269,
-      "meanAge": 59.75836431226766
+      "meanAge": 60.75836431226766
     },
     {
       "party": "I",
       "n": 3,
-      "meanAge": 69.33333333333333
+      "meanAge": 70.33333333333333
     }
   ],
   "senate": [
     {
       "party": "D",
       "n": 46,
-      "meanAge": 65.23913043478261
+      "meanAge": 66.23913043478261
     },
     {
       "party": "R",
       "n": 52,
-      "meanAge": 65.48076923076923
+      "meanAge": 66.48076923076923
     },
     {
       "party": "I",
       "n": 2,
-      "meanAge": 83.5
+      "meanAge": 84.5
     }
   ],
   "house": [
     {
       "party": "D",
       "n": 213,
-      "meanAge": 59.178403755868544
+      "meanAge": 60.178403755868544
     },
     {
       "party": "R",
       "n": 217,
-      "meanAge": 58.38709677419355
+      "meanAge": 59.38709677419355
     },
     {
       "party": "I",
       "n": 1,
-      "meanAge": 41
+      "meanAge": 42
     }
   ],
   "bands": [
     {
       "threshold": 65,
-      "D": 100,
-      "R": 95,
+      "D": 107,
+      "R": 106,
       "I": 2,
-      "total": 197
+      "total": 215
     },
     {
       "threshold": 70,
-      "D": 76,
-      "R": 57,
+      "D": 79,
+      "R": 66,
       "I": 2,
-      "total": 135
+      "total": 147
     },
     {
       "threshold": 75,
-      "D": 45,
-      "R": 26,
+      "D": 52,
+      "R": 33,
       "I": 2,
-      "total": 73
+      "total": 87
     },
     {
       "threshold": 80,
-      "D": 18,
-      "R": 7,
+      "D": 26,
+      "R": 9,
       "I": 2,
-      "total": 27
+      "total": 37
     }
   ],
   "houseBands": [
     {
       "threshold": 65,
-      "D": 75,
-      "R": 64,
+      "D": 80,
+      "R": 74,
       "I": 0,
-      "total": 139
+      "total": 154
     },
     {
       "threshold": 70,
-      "D": 60,
-      "R": 37,
+      "D": 62,
+      "R": 43,
       "I": 0,
-      "total": 97
+      "total": 105
     },
     {
       "threshold": 75,
-      "D": 34,
-      "R": 17,
+      "D": 39,
+      "R": 19,
       "I": 0,
-      "total": 51
+      "total": 58
     },
     {
       "threshold": 80,
-      "D": 15,
-      "R": 4,
+      "D": 20,
+      "R": 6,
       "I": 0,
-      "total": 19
+      "total": 26
     }
   ],
   "over80": {
-    "total": 27,
-    "D": 18,
-    "R": 7,
+    "total": 37,
+    "D": 26,
+    "R": 9,
     "I": 2,
     "members": [
       {
@@ -124,7 +124,7 @@
         "party": "R",
         "chamber": "senate",
         "state": "IA",
-        "age": 93
+        "age": 94
       },
       {
         "bioguide": "R000395",
@@ -132,7 +132,7 @@
         "party": "R",
         "chamber": "house",
         "state": "KY",
-        "age": 89
+        "age": 90
       },
       {
         "bioguide": "W000187",
@@ -140,7 +140,7 @@
         "party": "D",
         "chamber": "house",
         "state": "CA",
-        "age": 88
+        "age": 89
       },
       {
         "bioguide": "H000874",
@@ -148,7 +148,7 @@
         "party": "D",
         "chamber": "house",
         "state": "MD",
-        "age": 87
+        "age": 88
       },
       {
         "bioguide": "C000537",
@@ -156,7 +156,7 @@
         "party": "D",
         "chamber": "house",
         "state": "SC",
-        "age": 86
+        "age": 87
       },
       {
         "bioguide": "P000197",
@@ -164,7 +164,7 @@
         "party": "D",
         "chamber": "house",
         "state": "CA",
-        "age": 86
+        "age": 87
       },
       {
         "bioguide": "S000033",
@@ -172,7 +172,7 @@
         "party": "I",
         "chamber": "senate",
         "state": "VT",
-        "age": 85
+        "age": 86
       },
       {
         "bioguide": "D000096",
@@ -180,7 +180,7 @@
         "party": "D",
         "chamber": "house",
         "state": "IL",
-        "age": 85
+        "age": 86
       },
       {
         "bioguide": "C001051",
@@ -188,7 +188,7 @@
         "party": "R",
         "chamber": "house",
         "state": "TX",
-        "age": 85
+        "age": 86
       },
       {
         "bioguide": "W000808",
@@ -196,7 +196,7 @@
         "party": "D",
         "chamber": "house",
         "state": "FL",
-        "age": 84
+        "age": 85
       },
       {
         "bioguide": "M000355",
@@ -204,7 +204,7 @@
         "party": "R",
         "chamber": "senate",
         "state": "KY",
-        "age": 84
+        "age": 85
       },
       {
         "bioguide": "R000584",
@@ -212,7 +212,7 @@
         "party": "R",
         "chamber": "senate",
         "state": "ID",
-        "age": 83
+        "age": 84
       },
       {
         "bioguide": "D000216",
@@ -220,7 +220,7 @@
         "party": "D",
         "chamber": "house",
         "state": "CT",
-        "age": 83
+        "age": 84
       },
       {
         "bioguide": "F000450",
@@ -228,7 +228,7 @@
         "party": "R",
         "chamber": "house",
         "state": "NC",
-        "age": 83
+        "age": 84
       },
       {
         "bioguide": "K000383",
@@ -236,7 +236,7 @@
         "party": "I",
         "chamber": "senate",
         "state": "ME",
-        "age": 82
+        "age": 83
       },
       {
         "bioguide": "M001163",
@@ -244,7 +244,7 @@
         "party": "D",
         "chamber": "house",
         "state": "CA",
-        "age": 82
+        "age": 83
       },
       {
         "bioguide": "C001061",
@@ -252,7 +252,7 @@
         "party": "D",
         "chamber": "house",
         "state": "MO",
-        "age": 82
+        "age": 83
       },
       {
         "bioguide": "S001145",
@@ -260,7 +260,7 @@
         "party": "D",
         "chamber": "house",
         "state": "IL",
-        "age": 82
+        "age": 83
       },
       {
         "bioguide": "D000563",
@@ -268,7 +268,7 @@
         "party": "D",
         "chamber": "senate",
         "state": "IL",
-        "age": 82
+        "age": 83
       },
       {
         "bioguide": "W000822",
@@ -276,7 +276,7 @@
         "party": "D",
         "chamber": "house",
         "state": "NJ",
-        "age": 81
+        "age": 82
       },
       {
         "bioguide": "B001307",
@@ -284,7 +284,7 @@
         "party": "R",
         "chamber": "house",
         "state": "IN",
-        "age": 81
+        "age": 82
       },
       {
         "bioguide": "G000559",
@@ -292,7 +292,7 @@
         "party": "D",
         "chamber": "house",
         "state": "CA",
-        "age": 81
+        "age": 82
       },
       {
         "bioguide": "A000370",
@@ -300,7 +300,7 @@
         "party": "D",
         "chamber": "house",
         "state": "NC",
-        "age": 80
+        "age": 81
       },
       {
         "bioguide": "M000133",
@@ -308,7 +308,7 @@
         "party": "D",
         "chamber": "senate",
         "state": "MA",
-        "age": 80
+        "age": 81
       },
       {
         "bioguide": "D000399",
@@ -316,7 +316,7 @@
         "party": "D",
         "chamber": "house",
         "state": "TX",
-        "age": 80
+        "age": 81
       },
       {
         "bioguide": "K000009",
@@ -324,7 +324,7 @@
         "party": "D",
         "chamber": "house",
         "state": "OH",
-        "age": 80
+        "age": 81
       },
       {
         "bioguide": "B001277",
@@ -332,6 +332,86 @@
         "party": "D",
         "chamber": "senate",
         "state": "CT",
+        "age": 81
+      },
+      {
+        "bioguide": "G000553",
+        "name": "Al Green",
+        "party": "D",
+        "chamber": "house",
+        "state": "TX",
+        "age": 80
+      },
+      {
+        "bioguide": "B001301",
+        "name": "Jack Bergman",
+        "party": "R",
+        "chamber": "house",
+        "state": "MI",
+        "age": 80
+      },
+      {
+        "bioguide": "S001181",
+        "name": "Jeanne Shaheen",
+        "party": "D",
+        "chamber": "senate",
+        "state": "NH",
+        "age": 80
+      },
+      {
+        "bioguide": "N000002",
+        "name": "Jerrold Nadler",
+        "party": "D",
+        "chamber": "house",
+        "state": "NY",
+        "age": 80
+      },
+      {
+        "bioguide": "W000795",
+        "name": "Joe Wilson",
+        "party": "R",
+        "chamber": "house",
+        "state": "SC",
+        "age": 80
+      },
+      {
+        "bioguide": "H001042",
+        "name": "Mazie K. Hirono",
+        "party": "D",
+        "chamber": "senate",
+        "state": "HI",
+        "age": 80
+      },
+      {
+        "bioguide": "W000800",
+        "name": "Peter Welch",
+        "party": "D",
+        "chamber": "senate",
+        "state": "VT",
+        "age": 80
+      },
+      {
+        "bioguide": "S000185",
+        "name": "Robert C. \"Bobby\" Scott",
+        "party": "D",
+        "chamber": "house",
+        "state": "VA",
+        "age": 80
+      },
+      {
+        "bioguide": "B000490",
+        "name": "Sanford D. Bishop, Jr.",
+        "party": "D",
+        "chamber": "house",
+        "state": "GA",
+        "age": 80
+      },
+      {
+        "bioguide": "L000397",
+        "name": "Zoe Lofgren",
+        "party": "D",
+        "chamber": "house",
+        "state": "CA",
         "age": 80
       }
     ]
@@ -341,8 +421,8 @@
       "group": "overall",
       "nD": 259,
       "nR": 269,
-      "meanD": 60.254826254826256,
-      "meanR": 59.75836431226766,
+      "meanD": 61.254826254826256,
+      "meanR": 60.75836431226766,
       "meanDiff": 0.49646194255859655,
       "t": 0.45841605085229264,
       "df": 508.2907178320905,
@@ -353,8 +433,8 @@
       "group": "senate",
       "nD": 46,
       "nR": 52,
-      "meanD": 65.23913043478261,
-      "meanR": 65.48076923076923,
+      "meanD": 66.23913043478261,
+      "meanR": 66.48076923076923,
       "meanDiff": -0.24163879598661708,
       "t": -0.1125215700272198,
       "df": 94.70264242182365,
